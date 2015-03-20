@@ -1,6 +1,6 @@
 Welcome to the mydocument wiki!
 #英语写作资料#
--[教学大纲]
+## -[教学大纲]
 * 周数    授课内容
 * 4	Introduction to Practical English Writing
 * 5	Sentences and Grammar
@@ -11,10 +11,10 @@ Welcome to the mydocument wiki!
 * 11	Translation: Sentence
 * 12	Translation: Paragraph
 * 13	Business Correspondences
-* 14	Final Examination
+* 14	Final Examination)
 
--[教学资料]
--[课堂作业]
+## -[教学资料]
+## -[课堂作业]
 
 ***
 
